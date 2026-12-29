@@ -1,4 +1,4 @@
-# AEGIS — a mind that sleeps like a dolphin
+# Unihemispheric Mind — a mind that sleeps like a dolphin
 
 **One idea, documented and measured on real hardware:**
 an AI companion that evolves continuously by alternating
